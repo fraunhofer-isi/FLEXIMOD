@@ -20,7 +20,7 @@ import pyomo.environ as pyo
 from flexi_mod.config.case_config import CaseConfig
 from flexi_mod.markets.afrr_capacity import (
     BalancingCapacityAward,
-    capacity_award_result_fields,
+    capacity_award_result_frame,
 )
 from flexi_mod.markets.afrr_energy import BalancingEnergyActivation
 from flexi_mod.markets.day_ahead import DayAheadPosition
@@ -211,6 +211,14 @@ def _map_steam(
         None,
     )
     rows: list[dict[str, object]] = []
+    # The capacity-award fields are identical for every row of this stage and must
+    # not be rebuilt per timestamp: building one frame per row re-validates every
+    # award series 9x per row and dominates the runtime of a full-year run.
+    capacity_fields = capacity_award_result_frame(
+        capacity_award,
+        context.forecasts.index,
+        dt_hours,
+    )
 
     for position, timestamp in enumerate(context.forecasts.index):
         physical = route.physical_result_fields(model, position)
@@ -345,11 +353,7 @@ def _map_steam(
         tax_cost = pyomo_value(model.tax_cost[position])
         gas_cost = pyomo_value(model.gas_cost[position])
         co2_cost = pyomo_value(model.co2_cost[position])
-        capacity_market_fields = capacity_award_result_fields(
-            capacity_award,
-            timestamp,
-            dt_hours,
-        )
+        capacity_market_fields = capacity_fields.iloc[position].to_dict()
 
         row: dict[str, object] = {
             "datetime": timestamp,
