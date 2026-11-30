@@ -1,0 +1,30 @@
+# SPDX-FileCopyrightText: FLEXIMOD Developers
+#
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "FLEXIMOD"
+abstract: >-
+  FLEXIMOD (FLEXibility Integration of Demand-side technologies for Market
+  Opportunities and Dispatch) is a multi-sector modelling framework for assessing
+  the flexibility, physically feasible dispatch, and electricity-market
+  opportunities of demand-side technologies.
+type: software
+authors:
+  - given-names: Manish
+    family-names: Gaebelein-Khanra
+    affiliation: "Fraunhofer Institute for Systems and Innovation Research ISI"
+  - given-names: Julian
+    family-names: Thoma
+    affiliation: "Fraunhofer Institute for Systems and Innovation Research ISI"
+version: "0.1.0"
+license: AGPL-3.0-or-later
+repository-code: "https://github.com/fraunhofer-isi/FLEXIMOD"
+url: "https://github.com/fraunhofer-isi/FLEXIMOD"
+keywords:
+  - energy-system-modelling
+  - demand-side-flexibility
+  - electricity-markets
+  - dispatch-optimization
+  - sector-coupling
