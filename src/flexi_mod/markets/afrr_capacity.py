@@ -239,15 +239,6 @@ class BalancingCapacityAward:
             index=index,
         )
 
-    def result_fields(
-        self,
-        timestamp: pd.Timestamp,
-        timestep_hours: float,
-    ) -> dict[str, object]:
-        """Return this award's standard output fields for one timestamp."""
-
-        return self.result_frame(pd.Index([timestamp]), timestep_hours).iloc[0].to_dict()
-
 
 def capacity_award_result_frame(
     award: BalancingCapacityAward | None,
@@ -263,24 +254,6 @@ def capacity_award_result_frame(
     if award is None:
         award = BalancingCapacityAward.empty(index)
     return award.result_frame(index, timestep_hours)
-
-
-def capacity_award_result_fields(
-    award: BalancingCapacityAward | None,
-    timestamp: pd.Timestamp,
-    timestep_hours: float,
-) -> dict[str, object]:
-    """Return common aFRR-capacity output fields for one timestamp."""
-
-    return (
-        capacity_award_result_frame(
-            award,
-            pd.Index([timestamp]),
-            timestep_hours,
-        )
-        .iloc[0]
-        .to_dict()
-    )
 
 
 def capacity_award_from_result_frame(
