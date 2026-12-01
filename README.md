@@ -416,3 +416,36 @@ The plant model follows a component/plant split similar to the reference ASSUME-
 ## Market Data Warning
 
 Do not push licensed EPEX/EEX or other proprietary market data to GitHub. The `.gitignore` excludes `data/input/**/forecasts_df.csv` and generated outputs by default. Keep only small non-confidential examples and templates under version control.
+
+## License
+
+FLEXIMOD is licensed under the **GNU Affero General Public License v3.0 or later
+(AGPL-3.0-or-later)**. The full license text is in
+[`LICENSES/AGPL-3.0-or-later.txt`](LICENSES/AGPL-3.0-or-later.txt).
+
+The repository is [REUSE](https://reuse.software/) compliant: every file carries
+a machine-readable copyright and license annotation (an SPDX header, or an
+accompanying `.license` file for binary and data files).
+
+## Third-Party Software
+
+FLEXIMOD does not redistribute third-party software; dependencies are only
+declared in `pyproject.toml` / `requirements.txt` and installed via `pip`. See
+[`THIRDPARTY.md`](THIRDPARTY.md) for the list of dependencies and their licenses.
+
+## Citation
+
+If you use FLEXIMOD in your research, please cite it using the metadata in
+[`CITATION.cff`](CITATION.cff).
+
+## Funding
+
+FLEXIMOD was developed at the Fraunhofer Institute for Systems and Innovation
+Research ISI.
+
+## Imprint
+
+This repository is published by the Fraunhofer Institute for Systems and
+Innovation Research ISI. See the Fraunhofer ISI
+[imprint](https://www.isi.fraunhofer.de/en/impressum.html) and
+[data protection notice](https://www.isi.fraunhofer.de/en/datenschutzerklaerung.html).

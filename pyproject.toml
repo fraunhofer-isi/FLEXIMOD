@@ -61,3 +61,7 @@ select = ["E", "F", "I", "UP", "B"]
 [tool.pytest.ini_options]
 pythonpath = ["src"]
 testpaths = ["tests"]
+
+[tool.codespell]
+# "THIRDPARTY" is the REUSE/Fraunhofer file name THIRDPARTY.md, not a typo.
+ignore-words-list = "thirdparty"
