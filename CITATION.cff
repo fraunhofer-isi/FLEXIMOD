@@ -28,3 +28,36 @@ keywords:
   - electricity-markets
   - dispatch-optimization
   - sector-coupling
+references:
+  - type: report
+    title: "Unlocking industrial flexibility with thermal storage. Evidence from EU countries"
+    abstract: >-
+      Study in which the FLEXIMOD model was applied and its results were
+      presented. Produced within the framework of "Power-2-Heat: Climate-neutral
+      industrial process heat".
+    authors:
+      - given-names: Tobias
+        family-names: Fleiter
+        affiliation: "Fraunhofer Institute for Systems and Innovation Research ISI"
+      - given-names: "Simon Lukas"
+        family-names: Bußmann
+        affiliation: "Fraunhofer Institute for Systems and Innovation Research ISI"
+      - given-names: Luna
+        family-names: Lütz
+        affiliation: "Fraunhofer Institute for Systems and Innovation Research ISI"
+      - given-names: Manish
+        family-names: Gaebelein-Khanra
+        affiliation: "Fraunhofer Institute for Systems and Innovation Research ISI"
+      - given-names: Julian
+        family-names: Thoma
+        affiliation: "Fraunhofer Institute for Systems and Innovation Research ISI"
+      - given-names: Paul
+        family-names: Bluemle
+        affiliation: "Fraunhofer Institute for Systems and Innovation Research ISI"
+    institution:
+      name: "Agora Industry and Fraunhofer ISI"
+    year: 2026
+    month: 11
+    number: "436/11-S-2026/EN"
+    version: "1.1"
+    url: "https://www.agora-industry.org/publications/unlocking-industrial-flexibility-with-thermal-storage"
