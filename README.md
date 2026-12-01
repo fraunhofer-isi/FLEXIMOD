@@ -440,16 +440,8 @@ If you use FLEXIMOD in your research, please cite it using the metadata in
 
 ## Funding
 
-<!--
-TODO: Replace the text below with the actual project and funding details for
-FLEXIMOD (funder, programme, and grant/contract number). If the work is
-EU-funded, also add the EU flag image, which Fraunhofer ISI keeps centrally:
-https://github.com/fraunhofer-isi/.github/blob/main/eu_flag_readme.md
-Remove this comment once completed.
--->
-
-This software was developed at the Fraunhofer Institute for Systems and
-Innovation Research ISI. _Funding details to be added._
+FLEXIMOD was developed at the Fraunhofer Institute for Systems and Innovation
+Research ISI.
 
 ## Imprint
 
